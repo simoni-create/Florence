@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Florence Wanjiru Mwangi, a creative and driven university student.">
+  <title>Florence Wanjiru Mwangi | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Florence</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">ICS 2215 · Same class as Simon Mbugua</p>
+          <h1>Hi, I’m <span>Florence Wanjiru Mwangi</span>.</h1>
+          <p class="lead">
+            I am a passionate student who enjoys learning, creativity, teamwork, and building digital solutions that are practical, attractive, and user-friendly.
+          </p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">See My Projects</a>
+            <a href="contact.html" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img src="images/profile.svg" alt="Profile illustration for Florence Wanjiru Mwangi" class="hero-image">
+          <div class="hero-card-text">
+            <h2>Quick Profile</h2>
+            <ul>
+              <li><strong>Name:</strong> Florence Wanjiru Mwangi</li>
+              <li><strong>Email:</strong> flosssieshi@gmail.com</li>
+              <li><strong>Phone:</strong> 0742821384</li>
+              <li><strong>Style:</strong> Elegant, feminine, and clean</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label">What I offer</p>
+          <h2>My strengths</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Creative Presentation</h3>
+            <p>I enjoy presenting ideas in a neat, attractive, and organized way that is easy to understand.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Responsive Design</h3>
+            <p>I value digital work that looks good on mobile, tablet, and desktop screens.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Problem Solving</h3>
+            <p>I like using classroom knowledge to design simple solutions to real-life challenges.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-section">
+      <div class="container two-col-grid">
+        <div>
+          <p class="section-label">Personal statement</p>
+          <h2>Driven by growth and excellence</h2>
+          <p>
+            My academic journey continues to shape my confidence, discipline, and ability to work with modern tools and ideas. I aim to keep improving both technically and personally.
+          </p>
+        </div>
+
+        <div class="mini-panels">
+          <article class="mini-panel">
+            <span class="stat-number">4</span>
+            <p>Pages built for this portfolio</p>
+          </article>
+          <article class="mini-panel">
+            <span class="stat-number">3</span>
+            <p>Featured projects showcased</p>
+          </article>
+          <article class="mini-panel">
+            <span class="stat-number">100%</span>
+            <p>Responsive layout focus</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Florence Wanjiru Mwangi · Personal Portfolio</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
